@@ -33,3 +33,11 @@ in, and create the grpah by the information that we get from the server. in this
 <img width="565" alt="pic" src="https://user-images.githubusercontent.com/57071074/72737163-b75b1b80-3ba7-11ea-936d-ae423ec3f89c.png">
 
 <img width="686" alt="google_earth" src="https://user-images.githubusercontent.com/57071074/72726224-7acff580-3b90-11ea-944a-3523f6edd835.png">
+
+
+## extend the project
+in this extend we can to read details and insert details into database. in every game we connect to the server, and after we finish the game, we upload to the server some details: the rank of the robot,how much games we played,our best grade of the current game, and our current stage.(the stages are the number of games, and we can to step up in stages only if we passed the Previous steps in specific grade.-See the table in the image below).
+After a game we play, we upload to the data base all this details. As part of our project we there is another students in our class that do the same project and upload to the server their results. That way we can compare our results with other people and see which robot was able to eat more fruit in the time frame for each game. 
+![WhatsApp Image 2020-01-23 at 00 32 08 (1)](https://user-images.githubusercontent.com/57071074/72940885-63536100-3d78-11ea-840d-9fcff4ae408f.jpeg)
+
+ 
