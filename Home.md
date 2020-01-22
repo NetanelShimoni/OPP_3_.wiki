@@ -43,17 +43,4 @@ After a game we play, we upload to the data base all this details. As part of ou
 *here you can see how we read from the database all details you need
 <img width="539" alt="db1" src="https://user-images.githubusercontent.com/57071074/72941944-ed042e00-3d7a-11ea-9ada-2d9515f572b1.png">
 
-./Class.forName("com.mysql.jdbc.Driver");
-            connection =
-                    DriverManager.getConnection(jdbcUrl, jdbcUser, jdbcUserPassword);
-            statement = connection.createStatement();
-            allCustomersQuery = "SELECT * FROM Logs;";
-            resultSet = statement.executeQuery(allCustomersQuery);
-            while (resultSet.next()) {
-                int score = resultSet.getInt("score");
-                int moves = resultSet.getInt("moves");
-                int id = resultSet.getInt("UserID");
-                int levelID = resultSet.getInt("levelID");
-
-
 
