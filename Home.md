@@ -41,4 +41,22 @@ After a game we play, we upload to the data base all this details. As part of ou
 ![WhatsApp Image 2020-01-23 at 00 32 08 (1)](https://user-images.githubusercontent.com/57071074/72940885-63536100-3d78-11ea-840d-9fcff4ae408f.jpeg)
 ![WhatsApp Image 2020-01-23 at 00 19 15](https://user-images.githubusercontent.com/57071074/72941022-a57ca280-3d78-11ea-9ed8-34bd364e10cf.jpeg)
 
+
+`String ans = null;
+        String allCustomersQuery = "SELECT * FROM Users where userID=" + id + ";";
+        try {
+            Class.forName("com.mysql.jdbc.Driver");
+            Connection connection =
+                    DriverManager.getConnection(jdbcUrl, jdbcUser, jdbcUserPassword);
+            Statement statement = connection.createStatement();
+            ResultSet resultSet = statement.executeQuery(allCustomersQuery);
+            if (resultSet != null && resultSet.next()) {
+                ans = resultSet.getString("kml_" + level);
+            }
+        } catch (SQLException sqle) {
+            System.out.println("SQLException: " + sqle.getMessage());
+            System.out.println("Vendor Error: " + sqle.getErrorCode());
+        } catch (ClassNotFoundException e) {
+            e.printStackTrace();
+        }`
  
