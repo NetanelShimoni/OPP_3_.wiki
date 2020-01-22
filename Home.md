@@ -44,5 +44,21 @@ After a game we play, we upload to the data base all this details. As part of ou
 <img width="539" alt="db" src="https://user-images.githubusercontent.com/57071074/72941686-4c157300-3d7a-11ea-9d57-7ac5ede72149.png">
 
 
-
+> String ans = null;
+        String allCustomersQuery = "SELECT * FROM Users where userID=" + id + ";";
+        try {
+            Class.forName("com.mysql.jdbc.Driver");
+            Connection connection =
+                    DriverManager.getConnection(jdbcUrl, jdbcUser, jdbcUserPassword);
+            Statement statement = connection.createStatement();
+            ResultSet resultSet = statement.executeQuery(allCustomersQuery);
+            if (resultSet != null && resultSet.next()) {
+                ans = resultSet.getString("kml_" + level);
+            }
+        } catch (SQLException sqle) {
+            System.out.println("SQLException: " + sqle.getMessage());
+            System.out.println("Vendor Error: " + sqle.getErrorCode());
+        } catch (ClassNotFoundException e) {
+            e.printStackTrace();
+        }> 
  
